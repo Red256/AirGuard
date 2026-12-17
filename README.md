@@ -1,6 +1,6 @@
 # AirGuard
 
-AirGuard is an integrated mobile app and sensor system that monitors indoor CO₂, indoor PM2.5, and outdoor PM2.5 levels, providing clear, actionable recommendations on when to ventilate, keep windows closed, or investigate indoor pollution sources. The system features a custom-built air quality monitor equipped with a Sensirion SEN66 air sensor, a Particle Boron microcontroller, and an LED strip for visual feedback. The companion mobile app is developed using Expo and React Native.
+AirGuard is an integrated mobile app and sensor system that monitors indoor CO₂, indoor PM2.5, and outdoor PM2.5 levels, providing clear, actionable recommendations on when to ventilate, keep windows closed, or investigate indoor pollution sources. The system features a custom-built air quality monitor equipped with a Sensirion SEN66 air sensor, a Particle Boron microcontroller, and a built-in color LED light strip for visual feedback. The companion mobile app is developed using Expo and React Native.
 
 ## Demo video
 
